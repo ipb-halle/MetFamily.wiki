@@ -1,4 +1,4 @@
-Documentation of the project object (from now called dataList) created from using readProjectData, which contains the main data across MetFamily functionalities.
+Documentation of the project object (often referred to as `dataList` in the code) created from using readProjectData, which contains the main data across MetFamily functionalities.
 
 `dataList` is an object of class list, with length 59. The elements of that list are as follow:
 
