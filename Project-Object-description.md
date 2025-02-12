@@ -1,8 +1,8 @@
 Documentation of the project object (from now called dataList) created from using readProjectData, which contains the main data across MetFamily functionalities.
 
-dataList is an object of class list, length 59.
+`dataList` is an object of class list, with length 59. The elements of that list are as follow:
 
-|name                                    |class      |   length|
+|Name                                    |Class      |   Length|
 |:---------------------------------------|:----------|--------:|
 |dataFrameHeader                         |data.frame |    13666|
 |dataFrameMS1Header                      |data.frame |       44|
