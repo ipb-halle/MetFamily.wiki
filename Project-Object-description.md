@@ -5,8 +5,8 @@ Documentation of the project object (often referred to as `dataList` in the code
 |Name                                    |Class      |   Length|  Description|
 |:---------------------------------------|:----------|--------:|:------------|
 |dataFrameHeader                         |data.frame |    13666|
-|dataFrameMS1Header                      |data.frame |       44|Features as rows, with infos. MS1 values. |
-|dataFrameInfos                          |data.frame |       44|
+|dataFrameMS1Header                      |data.frame |       44|
+|dataFrameInfos                          |data.frame |       44| Features as rows, with infos. MS1 values. |
 |importParameterSet                      |list       |       18|
 |numberOfPrecursors                      |integer    |        1|
 |numberOfDuplicatedPrecursors            |integer    |        1|
