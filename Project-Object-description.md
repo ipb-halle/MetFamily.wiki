@@ -2,8 +2,8 @@ Documentation of the project object (often referred to as `dataList` in the code
 
 `dataList` is an object of class list, with length 59. The elements of that list are as follow:
 
-|Name                                    |Class      |   Length|
-|:---------------------------------------|:----------|--------:|
+|Name                                    |Class      |   Length|  Description|
+|:---------------------------------------|:----------|--------:|:------------|
 |dataFrameHeader                         |data.frame |    13666|
 |dataFrameMS1Header                      |data.frame |       44|
 |dataFrameInfos                          |data.frame |       44|
